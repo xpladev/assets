@@ -30,7 +30,7 @@ module.exports = {
       icon: 'https://assets.xpla.io/icon/svg/ibc/ATOM.svg',
       decimals: 6,
     },
-    'AF463B6FC78E0E6068C37DF909C6B5859067BFEDA858A14218A5397794EACF48': {
+    AF463B6FC78E0E6068C37DF909C6B5859067BFEDA858A14218A5397794EACF48: {
       denom:
         'ibc/AF463B6FC78E0E6068C37DF909C6B5859067BFEDA858A14218A5397794EACF48',
       path: 'transfer/channel-6/transfer/channel-220',
