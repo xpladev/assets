@@ -40,6 +40,17 @@ module.exports = {
       icon: 'https://assets.xpla.io/icon/svg/ibc/USDC.svg',
       decimals: 6,
     },
+    F61EC07441016D3F4507529C1FCCA547C4C19FB8E618CA6222068E01A8F9739B: {
+      denom:
+        'ibc/F61EC07441016D3F4507529C1FCCA547C4C19FB8E618CA6222068E01A8F9739B',
+      path: 'transfer/channel-9',
+      base_denom:
+        'factory/osmo1z6r6qdknhgsc0zeracktgpcxf43j6sekq07nw8sxduc9lg0qjjlqfu25e3/alloyed/allBTC',
+      symbol: 'allBTC',
+      name: 'Osmosis Alloyed Bitcoin',
+      icon: 'https://assets.xpla.io/icon/svg/ibc/BTC.svg',
+      decimals: 8,
+    },
   },
   testnet: {
     '5BDD47E9E73BF91C14497E254F0A751F1A7D3A6084343F66EA7CEE834A384651': {
